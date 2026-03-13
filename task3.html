@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xử lí Khiếu nại</title>
+</head>
+<body>
+
+    <h2>Form Xử lí khiếu nại</h2>
+    <br></br>
+    <form id="complaintForm">
+        <div class="form-group">
+            <label>Họ và Tên:</label>
+            <input type="text" required placeholder="Họ và tên">
+        </div>
+    <br></br>
+
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="email" required placeholder="abc@gmail.com">
+        </div>
+        <br></br>
+
+        <div class="form-group">
+            <label>Số điện thoại:</label>
+            <input type="tel" required  placeholder="0xxxxxxxxx">
+        </div>     
+        <br></br>
+
+        <div class="form-group">
+            <label>Loại vấn đề:</label>
+            <select required>
+                <option value="">-- Chọn loại vấn đề --</option>
+                <option value="giao_hang">Vấn đề giao hàng</option>
+                <option value="san_pham">Lỗi sản phẩm</option>
+                <option value="thai_do">Thái độ nhân viên</option>
+                <option value="khac">Khác</option>
+            </select>
+        </div>
+        <br></br>
+
+        <div class="form-group">
+            <label style="vertical-align: top;">Mô tả vấn đề:</label>
+            <textarea rows="4" required placeholder="Vui lòng mô tả chi tiết..."></textarea>
+        </div>
+
+        <br></br>
+        <div class="form-group">
+            <label>Đính kèm tệp (Chỉ nhận .jpg, .png, .pdf - Tối đa 5MB):</label><br>
+            <input type="file" id="fileInput" accept=".jpg, .png, .pdf" required>
+            <span id="fileName"></span><br>
+            <div id="fileError" style="display: none;">Kích thước tệp vượt quá 5MB. Vui lòng chọn tệp nhỏ hơn!</div>
+        </div>
+
+        <button type="submit">Gửi yêu cầu</button>
+    </form>
+
+</body>
+</html>
